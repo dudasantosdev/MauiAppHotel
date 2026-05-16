@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.Sobre"
+             BackgroundColor="#F3F0FF"
+             Title="Sobre">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="25">
+
+            <!-- Título -->
+            <Frame
+                BackgroundColor="#6C2BD9"
+                CornerRadius="25"
+                Padding="25"
+                HasShadow="True">
+
+                <VerticalStackLayout Spacing="10">
+
+                    <Label
+                        Text="🏨 APP HOTEL"
+                        FontSize="34"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center"
+                        TextColor="White" />
+
+                    <Label
+                        Text="Sistema de cálculo de hospedagem"
+                        FontSize="16"
+                        HorizontalOptions="Center"
+                        TextColor="#E9D5FF" />
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Card principal -->
+            <Frame
+                BackgroundColor="White"
+                CornerRadius="25"
+                Padding="30"
+                HasShadow="True">
+
+                <VerticalStackLayout Spacing="20">
+
+                    <Label
+                        Text="INFORMAÇÕES DO PROJETO"
+                        FontSize="24"
+                        FontAttributes="Bold"
+                        TextColor="#6C2BD9"
+                        HorizontalOptions="Center" />
+
+                    <BoxView
+                        HeightRequest="2"
+                        Color="#E9D5FF" />
+
+                    <!-- Desenvolvedor -->
+                    <Frame
+                        BackgroundColor="#F8F5FF"
+                        CornerRadius="15"
+                        Padding="15">
+
+                        <VerticalStackLayout>
+                            <Label
+                                Text="👩‍💻 Desenvolvedora"
+                                FontAttributes="Bold"
+                                FontSize="18"
+                                TextColor="#4C1D95" />
+
+                            <Label
+                                Text="Maria Eduarda Santos"
+                                FontSize="16"
+                                TextColor="#374151" />
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <!-- Curso -->
+                    <Frame
+                        BackgroundColor="#F8F5FF"
+                        CornerRadius="15"
+                        Padding="15">
+
+                        <VerticalStackLayout>
+                            <Label
+                                Text="📚 Curso"
+                                FontAttributes="Bold"
+                                FontSize="18"
+                                TextColor="#4C1D95" />
+
+                            <Label
+                                Text="Desenvolvimento de Sistemas"
+                                FontSize="16"
+                                TextColor="#374151" />
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <!-- Ano -->
+                    <Frame
+                        BackgroundColor="#F8F5FF"
+                        CornerRadius="15"
+                        Padding="15">
+
+                        <VerticalStackLayout>
+                            <Label
+                                Text="📅 Ano de Desenvolvimento"
+                                FontAttributes="Bold"
+                                FontSize="18"
+                                TextColor="#4C1D95" />
+
+                            <Label
+                                Text="2026"
+                                FontSize="16"
+                                TextColor="#374151" />
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <!-- Descrição -->
+                    <Frame
+                        BackgroundColor="#EEE7FF"
+                        CornerRadius="15"
+                        Padding="20">
+
+                        <Label
+                            Text="Este aplicativo foi desenvolvido utilizando .NET MAUI para realizar cálculos de hospedagem de forma prática, moderna e intuitiva."
+                            FontSize="15"
+                            HorizontalTextAlignment="Center"
+                            TextColor="#4B5563"/>
+                    </Frame>
+
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
